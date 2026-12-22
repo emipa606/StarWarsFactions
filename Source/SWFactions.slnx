@@ -6,4 +6,84 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="SWFactions/SWFactions.csproj" />
+  <Folder Name="/XML/1.7/Defs/SoundDefs/">
+    <File Path="../1.7/Defs/SoundDefs/Sounds_PJFac.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Buildings/">
+    <File Path="../1.7/Defs/Buildings/Buildings_Production.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/PawnkindDefs/">
+    <File Path="../1.7/Defs/PawnkindDefs/PawnKinds_Imp.xml" />
+    <File Path="../1.7/Defs/PawnkindDefs/PawnKinds_Rebel.xml" />
+    <File Path="../1.7/Defs/PawnkindDefs/PawnKinds_Scum.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/TraderKinds_Empire/">
+    <File Path="../1.7/Defs/TraderKinds_Empire/PJ_ImpTrader_Base.xml" />
+    <File Path="../1.7/Defs/TraderKinds_Empire/PJ_ImpTrader_Caravan.xml" />
+    <File Path="../1.7/Defs/TraderKinds_Empire/PJ_ImpTrader_Visitor.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThinktreeDefs/">
+    <File Path="../1.7/Defs/ThinktreeDefs/CompVehicles_ThinkTree.xml" />
+    <File Path="../1.7/Defs/ThinktreeDefs/PJ_Walker.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/Factions_Misc.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/">
+    <File Path="../1.7/Defs/Stats_Weapons_Melee.xml" />
+    <File Path="../1.7/Defs/ToolCapacity.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/BodyDefs/">
+    <File Path="../1.7/Defs/BodyDefs/BodyPartGroups.xml" />
+    <File Path="../1.7/Defs/BodyDefs/ImpWalker_BodiesAndParts.xml" />
+    <File Path="../1.7/Defs/BodyDefs/Speeder_BodiesAndParts.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/DamageDefs/">
+    <File Path="../1.7/Defs/DamageDefs/Maneuvers.xml" />
+    <File Path="../1.7/Defs/DamageDefs/PJ_SaberDamage.xml" />
+    <File Path="../1.7/Defs/DamageDefs/PJ_VibroDamage.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Stats/">
+    <File Path="../1.7/Defs/Stats/CompDeflection_StatWorkers.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/RulePacks/">
+    <File Path="../1.7/Defs/RulePacks/Imp_Namemaker.xml" />
+    <File Path="../1.7/Defs/RulePacks/Reb_Namemaker.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Apparel/">
+    <File Path="../1.7/Defs/Apparel/Apparel_composite.xml" />
+    <File Path="../1.7/Defs/Apparel/Apparel_imp.xml" />
+    <File Path="../1.7/Defs/Apparel/Apparel_JRobes.xml" />
+    <File Path="../1.7/Defs/Apparel/Apparel_Mando.xml" />
+    <File Path="../1.7/Defs/Apparel/Apparel_Rebel.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/WeaponDefs_Ranged/">
+    <File Path="../1.7/Defs/WeaponDefs_Ranged/Blaster_Weps.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/WeaponDefs_Melee/">
+    <File Path="../1.7/Defs/WeaponDefs_Melee/PJ_Categories.xml" />
+    <File Path="../1.7/Defs/WeaponDefs_Melee/PJ_Items.xml" />
+    <File Path="../1.7/Defs/WeaponDefs_Melee/PJ_Slots.xml" />
+    <File Path="../1.7/Defs/WeaponDefs_Melee/PJ_VibroWeps.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Loot/">
+    <File Path="../1.7/Defs/ThingDefs_Loot/PJ_Currencies.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/WorkGiverDefs/">
+    <File Path="../1.7/Defs/WorkGiverDefs/Workgiver_PJTable.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/LetterDefs/">
+    <File Path="../1.7/Defs/LetterDefs/FactionLetters.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/JobDefs/">
+    <File Path="../1.7/Defs/JobDefs/CompDeflector_Jobs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/FactionDefs/">
+    <File Path="../1.7/Defs/FactionDefs/Faction_Imperial.xml" />
+    <File Path="../1.7/Defs/FactionDefs/Faction_Rebel.xml" />
+    <File Path="../1.7/Defs/FactionDefs/Faction_Scum.xml" />
+  </Folder>
 </Solution>

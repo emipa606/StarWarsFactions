@@ -10,17 +10,6 @@
     <li>1.5</li>
   </supportedVersions>
   <packageId>projectjedi.factions</packageId>
-  <modDependencies>
-    <li>
-      <packageId>jecrell.jecstools</packageId>
-      <displayName>JecsTools</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/932008009</steamWorkshopUrl>
-      <downloadUrl>https://patreon.com/jecrell</downloadUrl>
-    </li>
-  </modDependencies>
-  <loadAfter>
-    <li>jecrell.jecstools</li>
-  </loadAfter>
   <description>1.5.0.0 (04-08-2024)
 
 	C# Programming by Jecrell.
