@@ -1,4 +1,4 @@
-# [Star Wars - Factions (Continued)]()
+# [Star Wars - Factions (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3861131872)
 
 ![Image](https://img.litet.net/logos/Info.png)
 
@@ -70,4 +70,6 @@ Jecrell - https://www.patreon.com/jecrell
 -  If you have the solution for a problem, please post it to the GitHub repository.
 -  Use [RimSort](https://github.com/RimSort/RimSort/releases/latest) to sort your mods
 
-  | empire, rebel
+  | empire, rebel 
+
+[![Image](https://img.shields.io/github/v/release/emipa606/StarWarsFactions?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3861131872) | empire, rebel

@@ -11,4 +11,53 @@
       </value>
     </match>
   </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/JobDef[defName="StarWars_WeaponCastDeflectVerb" and driverClass="StarWarsShared.Weapons.JobDriver_CastDeflectVerb"][2]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>(Defs/JobDef[defName="StarWars_WeaponCastDeflectVerb" and driverClass="StarWarsShared.Weapons.JobDriver_CastDeflectVerb"])[2]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SWSaber_Lightsaber"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/StatDef[defName="PJ_HeatDamageMultiplier"][2]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>(Defs/StatDef[defName="PJ_HeatDamageMultiplier"])[1]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/DamageArmorCategoryDef[defName="PJ_Lightsaber_Heat"][2]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>(Defs/DamageArmorCategoryDef[defName="PJ_Lightsaber_Heat"])[1]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/DamageDef[defName="PJ_SonicDam"][2]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>(Defs/DamageDef[defName="PJ_SonicDam"])[1]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/DamageDef[defName="PJ_PontiteDam"][2]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>(Defs/DamageDef[defName="PJ_PontiteDam"])[1]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/HediffDef[defName="PJ_SonicBoom" and description="SONIC-BOOOOOM!!!"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/HediffDef[defName="PJ_SonicBoom" and description="sonic fracture"]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="PJ_BulletDeflected" and label="improvised turret bullet"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[defName="PJ_BulletDeflected" and label="deflected projectile"]</xpath>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
 </Patch>

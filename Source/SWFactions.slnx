@@ -6,6 +6,7 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="SWFactions/SWFactions.csproj" />
+  <Project Path="../../StarWarsTheForce/Source/StarWarsShared/StarWarsShared.csproj" />
   <Folder Name="/XML/1.7/Defs/SoundDefs/">
     <File Path="../1.7/Defs/SoundDefs/Sounds_PJFac.xml" />
   </Folder>

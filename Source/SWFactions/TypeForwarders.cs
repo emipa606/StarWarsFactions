@@ -1,0 +1,15 @@
+using System.Runtime.CompilerServices;
+
+[assembly: TypeForwardedTo(typeof(SWFactions.CompDeflector))]
+[assembly: TypeForwardedTo(typeof(SWFactions.CompOversizedWeapon))]
+[assembly: TypeForwardedTo(typeof(SWFactions.CompProperties_Deflector))]
+[assembly: TypeForwardedTo(typeof(SWFactions.CompProperties_SlotLoadable))]
+[assembly: TypeForwardedTo(typeof(SWFactions.CompProperties_SlottedBonus))]
+[assembly: TypeForwardedTo(typeof(SWFactions.CompSlotLoadable))]
+[assembly: TypeForwardedTo(typeof(SWFactions.CompSlottedBonus))]
+[assembly: TypeForwardedTo(typeof(SWFactions.JobDriver_GatherSlotItem))]
+[assembly: TypeForwardedTo(typeof(SWFactions.SlotLoadable))]
+[assembly: TypeForwardedTo(typeof(SWFactions.SlotLoadableDef))]
+[assembly: TypeForwardedTo(typeof(SWFactions.StatWorker_DeflectionChance))]
+[assembly: TypeForwardedTo(typeof(SWFactions.Verb_Deflected))]
+[assembly: TypeForwardedTo(typeof(SWSaber.Utility))]

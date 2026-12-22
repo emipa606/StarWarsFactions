@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <ThingDef Class="SWFactions.SlotLoadableDef">
+  <ThingDef Class="StarWarsShared.Weapons.Factions.SlotLoadableDef">
     <defName>PJ_VibroMotorSlot</defName>
-    <thingClass>SWFactions.SlotLoadable</thingClass>
+    <thingClass>StarWarsShared.Weapons.Factions.SlotLoadable</thingClass>
     <label>Vibro Motor</label>
     <description>A compact ultrasonic vibration generator slot.</description>
     <slottableThingDefs>

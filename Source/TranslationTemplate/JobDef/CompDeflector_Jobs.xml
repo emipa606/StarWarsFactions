@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   <!-- EN: Deflecting -->
-  <CastDeflectVerb.reportString>Deflecting</CastDeflectVerb.reportString>
+  <StarWars_WeaponCastDeflectVerb.reportString>Deflecting</StarWars_WeaponCastDeflectVerb.reportString>
   <!-- EN: SWFactions_LoadingVibroCell -->
   <SWFactions_GatherSlotItem.reportString>SWFactions_LoadingVibroCell</SWFactions_GatherSlotItem.reportString>
 </LanguageData>

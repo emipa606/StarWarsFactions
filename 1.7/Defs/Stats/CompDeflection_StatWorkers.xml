@@ -2,7 +2,7 @@
 <Defs>
   <StatDef>
     <defName>MeleeWeapon_DeflectionChance</defName>
-    <workerClass>SWFactions.StatWorker_DeflectionChance</workerClass>
+    <workerClass>StarWarsShared.Weapons.Factions.StatWorker_DeflectionChance</workerClass>
     <label>deflection chance</label>
     <description>Chance to deflect ranged projectiles with melee weapon.</description>
     <category>PawnCombat</category>
