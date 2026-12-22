@@ -1,5 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
+  
   <!-- EN: Acid burn -->
   <PJ_AcBurn.label>Acid burn</PJ_AcBurn.label>
   <!-- EN: I'm meeeeelting! -->
@@ -12,6 +13,7 @@
   <PJ_AcBurn.injuryProps.destroyedLabel>Melted off</PJ_AcBurn.injuryProps.destroyedLabel>
   <!-- EN: Melted out -->
   <PJ_AcBurn.injuryProps.destroyedOutLabel>Melted out</PJ_AcBurn.injuryProps.destroyedOutLabel>
+  
   <!-- EN: Blaster burn -->
   <PJ_BBurn.label>Blaster burn</PJ_BBurn.label>
   <!-- EN: A bad burn from a blaster. -->
@@ -24,6 +26,7 @@
   <PJ_BBurn.injuryProps.destroyedLabel>Blasted off</PJ_BBurn.injuryProps.destroyedLabel>
   <!-- EN: Blasted out -->
   <PJ_BBurn.injuryProps.destroyedOutLabel>Blasted out</PJ_BBurn.injuryProps.destroyedOutLabel>
+  
   <!-- EN: sonic -->
   <PJ_VibroSonic.label>sonic</PJ_VibroSonic.label>
   <!-- EN: SONIC-BOOOOM! -->
@@ -34,4 +37,5 @@
   <PJ_VibroSonic.injuryProps.destroyedLabel>Sliced off</PJ_VibroSonic.injuryProps.destroyedLabel>
   <!-- EN: sliced out -->
   <PJ_VibroSonic.injuryProps.destroyedOutLabel>sliced out</PJ_VibroSonic.injuryProps.destroyedOutLabel>
+  
 </LanguageData>
